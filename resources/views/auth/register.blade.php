@@ -3,15 +3,15 @@
 @section('title', 'Register')
 
 @section('content')
-<div class="min-h-screen flex items-center justify-center bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+<div class="min-h-screen flex items-center justify-center bg-[#222222] py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-md w-full space-y-8">
         <!-- Header -->
         <div class="text-center">
-            <h2 class="text-3xl font-bold text-gray-900">Create Account</h2>
-            <p class="mt-2 text-sm text-gray-600">Sign up to get started</p>
+            <h2 class="text-3xl font-bold text-white">Create Account</h2>
+            <p class="mt-2 text-sm text-white">Sign up to get started</p>
         </div>
 
-        <div class="bg-white py-8 px-6 shadow-sm rounded-lg border border-gray-200">
+        <div class="bg-[#2e2e2e] py-8 px-6 shadow-sm rounded-lg border border-gray-700">
             <!-- Success Message -->
             @if(session('success'))
                 <div class="mb-4 p-3 bg-green-50 border border-green-200 text-green-700 rounded-lg text-sm">
@@ -34,7 +34,7 @@
 
                 <!-- Name Field -->
                 <div>
-                    <label for="name" class="block text-sm font-medium text-gray-700 mb-1">
+                    <label for="name" class="block text-sm font-medium text-white mb-1">
                         Full Name
                     </label>
                     <input
@@ -44,13 +44,13 @@
                         value="{{ old('name') }}"
                         placeholder="John Doe"
                         required
-                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        class="w-full px-3 py-2 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#1a1a1a] text-white"
                     >
                 </div>
 
                 <!-- Email Field -->
                 <div>
-                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">
+                    <label for="email" class="block text-sm font-medium text-white mb-1">
                         Email
                     </label>
                     <input
@@ -60,13 +60,13 @@
                         value="{{ old('email') }}"
                         placeholder="your@email.com"
                         required
-                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        class="w-full px-3 py-2 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#1a1a1a] text-white"
                     >
                 </div>
 
                 <!-- Password Field -->
                 <div>
-                    <label for="password" class="block text-sm font-medium text-gray-700 mb-1">
+                    <label for="password" class="block text-sm font-medium text-white mb-1">
                         Password
                     </label>
                     <input
@@ -75,14 +75,14 @@
                         name="password"
                         placeholder="••••••••"
                         required
-                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        class="w-full px-3 py-2 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#1a1a1a] text-white"
                     >
-                    <p class="mt-1 text-xs text-gray-500">Minimum 8 characters</p>
+                    <p class="mt-1 text-xs text-white">Minimum 8 characters</p>
                 </div>
 
                 <!-- Confirm Password Field -->
                 <div>
-                    <label for="password_confirmation" class="block text-sm font-medium text-gray-700 mb-1">
+                    <label for="password_confirmation" class="block text-sm font-medium text-white mb-1">
                         Confirm Password
                     </label>
                     <input
@@ -91,7 +91,7 @@
                         name="password_confirmation"
                         placeholder="••••••••"
                         required
-                        class="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent"
+                        class="w-full px-3 py-2 border border-gray-600 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-[#1a1a1a] text-white"
                     >
                 </div>
 
@@ -106,8 +106,8 @@
 
             <!-- Login Link -->
             <div class="mt-6 text-center text-sm">
-                <span class="text-gray-600">Already have an account? </span>
-                <a href="{{ route('login') }}" class="font-medium text-blue-600 hover:text-blue-500">
+                <span class="text-white">Already have an account? </span>
+                <a href="{{ route('login') }}" class="font-medium text-blue-400 hover:text-blue-300">
                     Sign in
                 </a>
             </div>

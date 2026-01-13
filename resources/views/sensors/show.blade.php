@@ -3,38 +3,38 @@
 @section('title', 'Sensor Details')
 
 @section('content')
-<div class="min-h-screen bg-gray-50 py-8">
+<div class="min-h-screen bg-[#222222] py-8">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Page Header -->
         <div class="mb-6">
-            <h1 class="text-2xl font-bold text-gray-900">Sensor Details</h1>
-            <p class="text-gray-600 mt-1">View sensor reading information</p>
+            <h1 class="text-2xl font-bold text-white">Sensor Details</h1>
+            <p class="text-white mt-1">View sensor reading information</p>
         </div>
 
         <!-- Details Card -->
-        <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6 mb-6">
+        <div class="bg-[#2e2e2e] rounded-lg shadow-sm border border-gray-700 p-6 mb-6">
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <!-- ID -->
-                <div class="border-b border-gray-200 pb-4">
-                    <div class="text-sm text-gray-600 mb-1">Sensor ID</div>
-                    <div class="text-lg font-bold text-gray-900">#{{ $sensor->id }}</div>
+                <div class="border-b border-gray-700 pb-4">
+                    <div class="text-sm text-white mb-1">Sensor ID</div>
+                    <div class="text-lg font-bold text-white">#{{ $sensor->id }}</div>
                 </div>
 
                 <!-- Created Date -->
-                <div class="border-b border-gray-200 pb-4">
-                    <div class="text-sm text-gray-600 mb-1">Created Date</div>
-                    <div class="text-lg font-medium text-gray-900">{{ $sensor->created_at->format('d M Y, H:i') }}</div>
+                <div class="border-b border-gray-700 pb-4">
+                    <div class="text-sm text-white mb-1">Created Date</div>
+                    <div class="text-lg font-medium text-white">{{ $sensor->created_at->format('d M Y, H:i') }}</div>
                 </div>
 
                 <!-- Temperature -->
-                <div class="border-b border-gray-200 pb-4">
-                    <div class="text-sm text-gray-600 mb-1">Temperature</div>
+                <div class="border-b border-gray-700 pb-4">
+                    <div class="text-sm text-white mb-1">Temperature</div>
                     <div class="flex items-center">
                         <span class="w-3 h-3 rounded-full mr-2 {{ $sensor->suhu > 30 ? 'bg-red-500' : 'bg-green-500' }}"></span>
-                        <span class="text-2xl font-bold text-gray-900">{{ $sensor->suhu }}°C</span>
+                        <span class="text-2xl font-bold text-white">{{ $sensor->suhu }}°C</span>
                     </div>
-                    <p class="text-xs text-gray-500 mt-1">
+                    <p class="text-xs text-white mt-1">
                         @if($sensor->suhu > 30)
                             High temperature
                         @else
@@ -44,13 +44,13 @@
                 </div>
 
                 <!-- Humidity -->
-                <div class="border-b border-gray-200 pb-4">
-                    <div class="text-sm text-gray-600 mb-1">Humidity</div>
+                <div class="border-b border-gray-700 pb-4">
+                    <div class="text-sm text-white mb-1">Humidity</div>
                     <div class="flex items-center">
                         <span class="w-3 h-3 rounded-full mr-2 {{ $sensor->kelembapan > 70 ? 'bg-blue-500' : 'bg-yellow-500' }}"></span>
-                        <span class="text-2xl font-bold text-gray-900">{{ $sensor->kelembapan }}%</span>
+                        <span class="text-2xl font-bold text-white">{{ $sensor->kelembapan }}%</span>
                     </div>
-                    <p class="text-xs text-gray-500 mt-1">
+                    <p class="text-xs text-white mt-1">
                         @if($sensor->kelembapan > 70)
                             High humidity
                         @else
@@ -61,13 +61,13 @@
 
                 <!-- Last Updated -->
                 <div class="pb-4">
-                    <div class="text-sm text-gray-600 mb-1">Last Updated</div>
-                    <div class="text-lg font-medium text-gray-900">{{ $sensor->updated_at->format('d M Y, H:i') }}</div>
+                    <div class="text-sm text-white mb-1">Last Updated</div>
+                    <div class="text-lg font-medium text-white">{{ $sensor->updated_at->format('d M Y, H:i') }}</div>
                 </div>
 
                 <!-- Status -->
                 <div class="pb-4">
-                    <div class="text-sm text-gray-600 mb-1">Status</div>
+                    <div class="text-sm text-white mb-1">Status</div>
                     <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-green-100 text-green-800">
                         Active
                     </span>
@@ -77,7 +77,7 @@
 
         <!-- Action Buttons -->
         <div class="flex items-center justify-between">
-            <a href="{{ route('sensors.index') }}" class="inline-flex items-center px-4 py-2 bg-gray-100 hover:bg-gray-200 text-gray-700 rounded-lg transition">
+            <a href="{{ route('sensors.index') }}" class="inline-flex items-center px-4 py-2 bg-[#1a1a1a] hover:bg-gray-700 text-white rounded-lg transition">
                 <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
                 </svg>
